@@ -1,1 +1,1 @@
-Back up V10. Replace public/index.html and netlify/functions/miaa.mjs in existing repository. Keep netlify.toml. Deploy and refresh. Select season, retrieve, review, apply only if correct. Historical data replaces active rankings only on confirmation. Publication date unavailable. Browser-local storage remains.
+Replace public/index.html in existing repository. Netlify function and configuration unchanged. Back up browser data first. Current-season updates require validation; historical data is preview only.
